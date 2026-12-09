@@ -89,7 +89,7 @@
     "commitlint": "21.3.0",
     "glob": "13.0.7",
     "husky": "9.1.7",
-    "lint-staged": "17.6.3",
+    "lint-staged": "17.7.0",
     "nock": "15.0.7",
     "playwright": "1.65.1",
     "preact-render-to-string": "6.8.3",
