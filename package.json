@@ -92,7 +92,7 @@
     "lint-staged": "17.7.0",
     "nock": "15.0.7",
     "playwright": "1.65.2",
-    "preact-render-to-string": "6.8.3",
+    "preact-render-to-string": "6.8.4",
     "rehype-format": "5.0.1",
     "rehype-stringify": "10.0.1",
     "remark": "15.0.1",
